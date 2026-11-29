@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T07:35:18.267481+00:00",
+  "generatedAt": "2026-11-29T20:39:49.931878+00:00",
   "layers": [
     {
       "id": "pcr-earthquakes",
@@ -22,8 +22,37 @@
         "field": "__value",
         "unit": "M"
       },
-      "count": 0,
-      "retrievedAt": "2026-11-29T07:35:18.267481+00:00"
+      "count": 2,
+      "sourceCount": 2,
+      "retrievedAt": "2026-11-29T20:39:49.931878+00:00",
+      "generatedAt": "2026-11-29T20:39:49.931878+00:00",
+      "bounds": [
+        [
+          12.208,
+          45.7032
+        ],
+        [
+          13.8182,
+          45.9427
+        ]
+      ],
+      "geometryTypes": [
+        "Point"
+      ],
+      "fields": [
+        "source",
+        "source_id",
+        "loc_type",
+        "description",
+        "dt",
+        "lat",
+        "lon",
+        "magnitudo",
+        "depth",
+        "profondita_km"
+      ],
+      "warnings": [],
+      "file": "pcr-earthquakes.geojson"
     },
     {
       "id": "pcr-webcams",
@@ -44,8 +73,8 @@
       "color": "#9fb5b1",
       "count": 64,
       "sourceCount": 64,
-      "retrievedAt": "2026-11-29T07:35:18.267481+00:00",
-      "generatedAt": "2026-11-29T07:35:18.267481+00:00",
+      "retrievedAt": "2026-11-29T20:39:49.931878+00:00",
+      "generatedAt": "2026-11-29T20:39:49.931878+00:00",
       "bounds": [
         [
           12.39437,
