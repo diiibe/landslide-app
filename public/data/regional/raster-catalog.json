@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T02:41:31.702277+00:00",
+  "generatedAt": "2026-12-03T07:30:45.360741+00:00",
   "layers": [
     {
       "id": "raster-trueorto-fvg-1720",
@@ -34,8 +34,8 @@
       "tiles": [
         "data/regional/raster-trueorto-fvg-1720/{z}/{x}/{y}.png"
       ],
-      "retrievedAt": "2026-12-02T02:41:33.366638+00:00",
-      "lastCheckedAt": "2026-12-02T02:41:33.366638+00:00",
+      "retrievedAt": "2026-12-03T07:30:46.771955+00:00",
+      "lastCheckedAt": "2026-12-03T07:30:46.771955+00:00",
       "tileCount": 176
     },
     {
@@ -71,8 +71,8 @@
       "tiles": [
         "data/regional/raster-ortofoto2012/{z}/{x}/{y}.png"
       ],
-      "retrievedAt": "2026-12-02T02:42:44.905756+00:00",
-      "lastCheckedAt": "2026-12-02T02:42:44.905756+00:00",
+      "retrievedAt": "2026-12-03T07:32:04.836818+00:00",
+      "lastCheckedAt": "2026-12-03T07:32:04.836818+00:00",
       "tileCount": 176
     },
     {
@@ -108,8 +108,8 @@
       "tiles": [
         "data/regional/raster-hillshade/{z}/{x}/{y}.png"
       ],
-      "retrievedAt": "2026-12-02T02:44:14.885323+00:00",
-      "lastCheckedAt": "2026-12-02T02:44:14.885323+00:00",
+      "retrievedAt": "2026-12-03T07:33:56.559430+00:00",
+      "lastCheckedAt": "2026-12-03T07:33:56.559430+00:00",
       "tileCount": 176
     }
   ]
