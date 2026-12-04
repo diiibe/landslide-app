@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+  "generatedAt": "2026-12-04T08:06:55.731369+00:00",
   "layers": [
     {
       "id": "ogs-mambo3-temp",
@@ -25,15 +25,15 @@
         }
       ],
       "liveKind": "erddap",
-      "retrievedAt": "2026-12-03T07:26:19.710778+00:00",
+      "retrievedAt": "2026-12-04T08:06:58.354265+00:00",
       "metric": {
         "field": "__value",
         "unit": "degC"
       },
-      "dataDate": "2026-12-03T07:00:00Z",
+      "dataDate": "2026-12-04T07:30:00Z",
       "count": 1,
       "sourceCount": 1,
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           13.5113333,
@@ -81,15 +81,15 @@
         }
       ],
       "liveKind": "erddap",
-      "retrievedAt": "2026-12-03T07:26:19.710778+00:00",
+      "retrievedAt": "2026-12-04T08:06:58.354265+00:00",
       "metric": {
         "field": "__value",
         "unit": "PSU"
       },
-      "dataDate": "2026-12-03T07:00:00Z",
+      "dataDate": "2026-12-04T07:30:00Z",
       "count": 1,
       "sourceCount": 1,
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           13.5113333,
@@ -137,15 +137,15 @@
         }
       ],
       "liveKind": "erddap",
-      "retrievedAt": "2026-12-03T07:26:19.710778+00:00",
+      "retrievedAt": "2026-12-04T08:06:58.354265+00:00",
       "metric": {
         "field": "__value",
         "unit": "ml/l"
       },
-      "dataDate": "2026-12-03T07:00:00Z",
+      "dataDate": "2026-12-04T07:30:00Z",
       "count": 1,
       "sourceCount": 1,
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           13.5113333,
@@ -193,15 +193,15 @@
         }
       ],
       "liveKind": "erddap",
-      "retrievedAt": "2026-12-03T07:26:19.710778+00:00",
+      "retrievedAt": "2026-12-04T08:06:58.354265+00:00",
       "metric": {
         "field": "__value",
         "unit": "ppb"
       },
-      "dataDate": "2026-12-03T07:00:00Z",
+      "dataDate": "2026-12-04T07:30:00Z",
       "count": 1,
       "sourceCount": 1,
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           13.5113333,
@@ -249,15 +249,15 @@
         }
       ],
       "liveKind": "erddap",
-      "retrievedAt": "2026-12-03T07:26:19.710778+00:00",
+      "retrievedAt": "2026-12-04T08:06:58.354265+00:00",
       "metric": {
         "field": "__value",
         "unit": "NTU"
       },
-      "dataDate": "2026-12-03T07:00:00Z",
+      "dataDate": "2026-12-04T07:30:00Z",
       "count": 1,
       "sourceCount": 1,
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           13.5113333,
@@ -305,17 +305,17 @@
         }
       ],
       "liveKind": "erddap",
-      "retrievedAt": "2026-12-03T07:26:22.061111+00:00",
+      "retrievedAt": "2026-12-04T08:07:01.247481+00:00",
       "metric": {
         "field": "__value",
         "unit": "m/s",
-        "min": -0.495,
-        "max": 0.153
+        "min": -0.454,
+        "max": 0.004
       },
-      "dataDate": "2026-12-03T07:00:00Z",
+      "dataDate": "2026-12-04T07:30:00Z",
       "count": 14,
       "sourceCount": 14,
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           13.5113333,
@@ -362,17 +362,17 @@
         }
       ],
       "liveKind": "erddap",
-      "retrievedAt": "2026-12-03T07:26:22.061111+00:00",
+      "retrievedAt": "2026-12-04T08:07:01.247481+00:00",
       "metric": {
         "field": "__value",
         "unit": "m/s",
-        "min": -0.465,
-        "max": 0.345
+        "min": -0.425,
+        "max": -0.012
       },
-      "dataDate": "2026-12-03T07:00:00Z",
+      "dataDate": "2026-12-04T07:30:00Z",
       "count": 14,
       "sourceCount": 14,
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           13.5113333,
@@ -419,17 +419,17 @@
         }
       ],
       "liveKind": "erddap",
-      "retrievedAt": "2026-12-03T07:26:22.061111+00:00",
+      "retrievedAt": "2026-12-04T08:07:01.247481+00:00",
       "metric": {
         "field": "__value",
         "unit": "m/s",
-        "min": -0.389,
-        "max": 0.409
+        "min": -0.407,
+        "max": 0.002
       },
-      "dataDate": "2026-12-03T07:00:00Z",
+      "dataDate": "2026-12-04T07:30:00Z",
       "count": 14,
       "sourceCount": 14,
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           13.5113333,
@@ -485,17 +485,17 @@
         }
       ],
       "liveKind": "erddap",
-      "retrievedAt": "2026-12-03T07:26:24.271009+00:00",
+      "retrievedAt": "2026-12-04T08:07:03.440961+00:00",
       "metric": {
         "field": "__value",
         "unit": "m",
         "min": 0.09,
-        "max": 0.19
+        "max": 0.32
       },
-      "dataDate": "2026-12-03T05:30:00Z",
+      "dataDate": "2026-12-04T06:00:00Z",
       "count": 3,
       "sourceCount": 3,
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           13.209,
@@ -550,17 +550,17 @@
         }
       ],
       "liveKind": "erddap",
-      "retrievedAt": "2026-12-03T07:26:24.271009+00:00",
+      "retrievedAt": "2026-12-04T08:07:03.440961+00:00",
       "metric": {
         "field": "__value",
         "unit": "s",
-        "min": 1.8,
-        "max": 2.2
+        "min": 2.3,
+        "max": 2.6
       },
-      "dataDate": "2026-12-03T05:30:00Z",
+      "dataDate": "2026-12-04T06:00:00Z",
       "count": 3,
       "sourceCount": 3,
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           13.209,
@@ -615,17 +615,17 @@
         }
       ],
       "liveKind": "erddap",
-      "retrievedAt": "2026-12-03T07:26:24.271009+00:00",
+      "retrievedAt": "2026-12-04T08:07:03.440961+00:00",
       "metric": {
         "field": "__value",
         "unit": "degree",
-        "min": 14.06,
-        "max": 188.44
+        "min": 85.78,
+        "max": 248.91
       },
-      "dataDate": "2026-12-03T05:30:00Z",
+      "dataDate": "2026-12-04T06:00:00Z",
       "count": 3,
       "sourceCount": 3,
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           13.209,
@@ -680,17 +680,17 @@
         }
       ],
       "liveKind": "erddap",
-      "retrievedAt": "2026-12-03T07:26:24.271009+00:00",
+      "retrievedAt": "2026-12-04T08:07:03.440961+00:00",
       "metric": {
         "field": "__value",
         "unit": "m",
-        "min": 0.14,
-        "max": 0.35
+        "min": 0.17,
+        "max": 0.5
       },
-      "dataDate": "2026-12-03T05:30:00Z",
+      "dataDate": "2026-12-04T06:00:00Z",
       "count": 3,
       "sourceCount": 3,
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           13.209,
@@ -745,17 +745,17 @@
         }
       ],
       "liveKind": "erddap",
-      "retrievedAt": "2026-12-03T07:26:24.271009+00:00",
+      "retrievedAt": "2026-12-04T08:07:03.440961+00:00",
       "metric": {
         "field": "__value",
         "unit": "s",
-        "min": 1.6,
-        "max": 6.2
+        "min": 2,
+        "max": 2.4
       },
-      "dataDate": "2026-12-03T05:30:00Z",
+      "dataDate": "2026-12-04T06:00:00Z",
       "count": 3,
       "sourceCount": 3,
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           13.209,
@@ -810,17 +810,17 @@
         }
       ],
       "liveKind": "erddap",
-      "retrievedAt": "2026-12-03T07:26:24.271009+00:00",
+      "retrievedAt": "2026-12-04T08:07:03.440961+00:00",
       "metric": {
         "field": "__value",
         "unit": "m",
         "min": 0.1,
-        "max": 0.24
+        "max": 0.35
       },
-      "dataDate": "2026-12-03T05:30:00Z",
+      "dataDate": "2026-12-04T06:00:00Z",
       "count": 3,
       "sourceCount": 3,
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           13.209,
@@ -875,17 +875,17 @@
         }
       ],
       "liveKind": "erddap",
-      "retrievedAt": "2026-12-03T07:26:24.271009+00:00",
+      "retrievedAt": "2026-12-04T08:07:03.440961+00:00",
       "metric": {
         "field": "__value",
         "unit": "s",
-        "min": 2,
-        "max": 4.2
+        "min": 2.6,
+        "max": 3
       },
-      "dataDate": "2026-12-03T05:30:00Z",
+      "dataDate": "2026-12-04T06:00:00Z",
       "count": 3,
       "sourceCount": 3,
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           13.209,
@@ -940,17 +940,17 @@
         }
       ],
       "liveKind": "erddap",
-      "retrievedAt": "2026-12-03T07:26:24.271009+00:00",
+      "retrievedAt": "2026-12-04T08:07:03.440961+00:00",
       "metric": {
         "field": "__value",
         "unit": "m",
         "min": 0.08,
-        "max": 0.19
+        "max": 0.28
       },
-      "dataDate": "2026-12-03T05:30:00Z",
+      "dataDate": "2026-12-04T06:00:00Z",
       "count": 3,
       "sourceCount": 3,
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           13.209,
@@ -1005,17 +1005,17 @@
         }
       ],
       "liveKind": "erddap",
-      "retrievedAt": "2026-12-03T07:26:24.271009+00:00",
+      "retrievedAt": "2026-12-04T08:07:03.440961+00:00",
       "metric": {
         "field": "__value",
         "unit": "s",
         "min": 2.6,
-        "max": 3.9
+        "max": 2.9
       },
-      "dataDate": "2026-12-03T05:30:00Z",
+      "dataDate": "2026-12-04T06:00:00Z",
       "count": 3,
       "sourceCount": 3,
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           13.209,
@@ -1070,17 +1070,17 @@
         }
       ],
       "liveKind": "erddap",
-      "retrievedAt": "2026-12-03T07:26:24.271009+00:00",
+      "retrievedAt": "2026-12-04T08:07:03.440961+00:00",
       "metric": {
         "field": "__value",
         "unit": "degree",
-        "min": 53.7,
-        "max": 79.3
+        "min": 53.6,
+        "max": 79.7
       },
-      "dataDate": "2026-12-03T05:30:00Z",
+      "dataDate": "2026-12-04T06:00:00Z",
       "count": 3,
       "sourceCount": 3,
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           13.209,
@@ -1135,17 +1135,17 @@
         }
       ],
       "liveKind": "erddap",
-      "retrievedAt": "2026-12-03T07:26:24.271009+00:00",
+      "retrievedAt": "2026-12-04T08:07:03.440961+00:00",
       "metric": {
         "field": "__value",
         "unit": "s",
-        "min": 2,
+        "min": 2.3,
         "max": 2.4
       },
-      "dataDate": "2026-12-03T05:30:00Z",
+      "dataDate": "2026-12-04T06:00:00Z",
       "count": 3,
       "sourceCount": 3,
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           13.209,
@@ -1191,15 +1191,15 @@
         }
       ],
       "liveKind": "erddap",
-      "retrievedAt": "2026-12-03T07:26:19.710778+00:00",
+      "retrievedAt": "2026-12-04T08:06:58.354265+00:00",
       "metric": {
         "field": "__value",
         "unit": "deg"
       },
-      "dataDate": "2026-12-03T07:00:00Z",
+      "dataDate": "2026-12-04T07:30:00Z",
       "count": 1,
       "sourceCount": 1,
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           13.5113333,
@@ -1247,15 +1247,15 @@
         }
       ],
       "liveKind": "erddap",
-      "retrievedAt": "2026-12-03T07:26:19.710778+00:00",
+      "retrievedAt": "2026-12-04T08:06:58.354265+00:00",
       "metric": {
         "field": "__value",
         "unit": "m/s"
       },
-      "dataDate": "2026-12-03T07:00:00Z",
+      "dataDate": "2026-12-04T07:30:00Z",
       "count": 1,
       "sourceCount": 1,
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           13.5113333,
@@ -1303,15 +1303,15 @@
         }
       ],
       "liveKind": "erddap",
-      "retrievedAt": "2026-12-03T07:26:19.710778+00:00",
+      "retrievedAt": "2026-12-04T08:06:58.354265+00:00",
       "metric": {
         "field": "__value",
         "unit": "degC"
       },
-      "dataDate": "2026-12-03T07:00:00Z",
+      "dataDate": "2026-12-04T07:30:00Z",
       "count": 1,
       "sourceCount": 1,
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           13.5113333,
@@ -1359,15 +1359,15 @@
         }
       ],
       "liveKind": "erddap",
-      "retrievedAt": "2026-12-03T07:26:19.710778+00:00",
+      "retrievedAt": "2026-12-04T08:06:58.354265+00:00",
       "metric": {
         "field": "__value",
         "unit": "mBar"
       },
-      "dataDate": "2026-12-03T07:00:00Z",
+      "dataDate": "2026-12-04T07:30:00Z",
       "count": 1,
       "sourceCount": 1,
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           13.5113333,
@@ -1415,15 +1415,15 @@
         }
       ],
       "liveKind": "erddap",
-      "retrievedAt": "2026-12-03T07:26:19.710778+00:00",
+      "retrievedAt": "2026-12-04T08:06:58.354265+00:00",
       "metric": {
         "field": "__value",
         "unit": "%"
       },
-      "dataDate": "2026-12-03T07:00:00Z",
+      "dataDate": "2026-12-04T07:30:00Z",
       "count": 1,
       "sourceCount": 1,
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           13.5113333,
@@ -1471,15 +1471,15 @@
         }
       ],
       "liveKind": "erddap",
-      "retrievedAt": "2026-12-03T07:26:19.710778+00:00",
+      "retrievedAt": "2026-12-04T08:06:58.354265+00:00",
       "metric": {
         "field": "__value",
         "unit": "m/s"
       },
-      "dataDate": "2026-12-03T07:00:00Z",
+      "dataDate": "2026-12-04T07:30:00Z",
       "count": 1,
       "sourceCount": 1,
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           13.5113333,
@@ -1527,15 +1527,15 @@
         }
       ],
       "liveKind": "erddap",
-      "retrievedAt": "2026-12-03T07:26:19.710778+00:00",
+      "retrievedAt": "2026-12-04T08:06:58.354265+00:00",
       "metric": {
         "field": "__value",
         "unit": "deg"
       },
-      "dataDate": "2026-12-03T07:00:00Z",
+      "dataDate": "2026-12-04T07:30:00Z",
       "count": 1,
       "sourceCount": 1,
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           13.5113333,
@@ -1583,15 +1583,15 @@
         }
       ],
       "liveKind": "erddap",
-      "retrievedAt": "2026-12-03T07:26:19.710778+00:00",
+      "retrievedAt": "2026-12-04T08:06:58.354265+00:00",
       "metric": {
         "field": "__value",
         "unit": "deg"
       },
-      "dataDate": "2026-12-03T07:00:00Z",
+      "dataDate": "2026-12-04T07:30:00Z",
       "count": 1,
       "sourceCount": 1,
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           13.5113333,
@@ -1639,15 +1639,15 @@
         }
       ],
       "liveKind": "erddap",
-      "retrievedAt": "2026-12-03T07:26:19.710778+00:00",
+      "retrievedAt": "2026-12-04T08:06:58.354265+00:00",
       "metric": {
         "field": "__value",
         "unit": "m/s"
       },
-      "dataDate": "2026-12-03T07:00:00Z",
+      "dataDate": "2026-12-04T07:30:00Z",
       "count": 1,
       "sourceCount": 1,
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           13.5113333,
@@ -1695,15 +1695,15 @@
         }
       ],
       "liveKind": "erddap",
-      "retrievedAt": "2026-12-03T07:26:19.710778+00:00",
+      "retrievedAt": "2026-12-04T08:06:58.354265+00:00",
       "metric": {
         "field": "__value",
         "unit": "mS/cm"
       },
-      "dataDate": "2026-12-03T07:00:00Z",
+      "dataDate": "2026-12-04T07:30:00Z",
       "count": 1,
       "sourceCount": 1,
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           13.5113333,
@@ -1751,15 +1751,15 @@
         }
       ],
       "liveKind": "erddap",
-      "retrievedAt": "2026-12-03T07:26:19.710778+00:00",
+      "retrievedAt": "2026-12-04T08:06:58.354265+00:00",
       "metric": {
         "field": "__value",
         "unit": "dbar"
       },
-      "dataDate": "2026-12-03T07:00:00Z",
+      "dataDate": "2026-12-04T07:30:00Z",
       "count": 1,
       "sourceCount": 1,
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           13.5113333,
@@ -1807,15 +1807,15 @@
         }
       ],
       "liveKind": "erddap",
-      "retrievedAt": "2026-12-03T07:26:19.710778+00:00",
+      "retrievedAt": "2026-12-04T08:06:58.354265+00:00",
       "metric": {
         "field": "__value",
         "unit": "m/s"
       },
-      "dataDate": "2026-12-03T07:00:00Z",
+      "dataDate": "2026-12-04T07:30:00Z",
       "count": 1,
       "sourceCount": 1,
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           13.5113333,
@@ -1859,12 +1859,14 @@
       "color": "#76acb1",
       "metric": {
         "field": "__value",
-        "unit": "mm"
+        "unit": "mm",
+        "min": 0.0,
+        "max": 0.2
       },
-      "count": 228,
-      "sourceCount": 228,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "count": 222,
+      "sourceCount": 222,
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.370662,
@@ -1909,10 +1911,10 @@
         "min": 0.0,
         "max": 5.0
       },
-      "count": 42,
-      "sourceCount": 42,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "count": 43,
+      "sourceCount": 43,
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.46588,
@@ -1956,7 +1958,7 @@
         "unit": "mm"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -1985,13 +1987,13 @@
       "metric": {
         "field": "__value",
         "unit": "°N",
-        "min": 3.0,
-        "max": 358.0
+        "min": 0.0,
+        "max": 354.0
       },
-      "count": 101,
-      "sourceCount": 101,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "count": 100,
+      "sourceCount": 100,
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.370662,
@@ -2033,13 +2035,13 @@
       "metric": {
         "field": "__value",
         "unit": "°N",
-        "min": 0.0,
-        "max": 350.4
+        "min": 2.0,
+        "max": 355.0
       },
-      "count": 101,
-      "sourceCount": 101,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "count": 100,
+      "sourceCount": 100,
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.370662,
@@ -2083,7 +2085,7 @@
         "unit": "°N"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -2114,7 +2116,7 @@
         "unit": "m/s"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -2145,7 +2147,7 @@
         "unit": "m/s"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -2176,7 +2178,7 @@
         "unit": "°N"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -2205,13 +2207,13 @@
       "metric": {
         "field": "__value",
         "unit": "°N",
-        "min": 11.0,
-        "max": 302.266666666667
+        "min": 7.86666666666667,
+        "max": 352.8
       },
-      "count": 12,
-      "sourceCount": 12,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "count": 13,
+      "sourceCount": 13,
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.544995,
@@ -2253,13 +2255,13 @@
       "metric": {
         "field": "__value",
         "unit": "m/s",
-        "min": 0.0,
-        "max": 2.26666666666667
+        "min": 0.02,
+        "max": 3.66666666666667
       },
       "count": 13,
       "sourceCount": 13,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.544995,
@@ -2301,13 +2303,13 @@
       "metric": {
         "field": "__value",
         "unit": "m/s",
-        "min": 0.0,
-        "max": 3.02666666666667
+        "min": 0.0666666666666667,
+        "max": 4.48666666666667
       },
       "count": 13,
       "sourceCount": 13,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.544995,
@@ -2349,13 +2351,13 @@
       "metric": {
         "field": "__value",
         "unit": "°N",
-        "min": 13.0,
-        "max": 303.466666666667
+        "min": 16.8,
+        "max": 352.666666666667
       },
-      "count": 12,
-      "sourceCount": 12,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "count": 13,
+      "sourceCount": 13,
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.544995,
@@ -2397,13 +2399,13 @@
       "metric": {
         "field": "__value",
         "unit": "hPa",
-        "min": 827.1,
-        "max": 1036.1
+        "min": 829.2,
+        "max": 1036.02
       },
-      "count": 64,
-      "sourceCount": 64,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "count": 63,
+      "sourceCount": 63,
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.370662,
@@ -2445,13 +2447,13 @@
       "metric": {
         "field": "__value",
         "unit": "°C",
-        "min": -6.49333333333333,
-        "max": 3.46666666666667
+        "min": -1.56,
+        "max": 9.21333333333333
       },
       "count": 16,
       "sourceCount": 16,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.544995,
@@ -2493,13 +2495,13 @@
       "metric": {
         "field": "__value",
         "unit": "°C",
-        "min": -8.62666666666667,
-        "max": 0.706666666666667
+        "min": -4.43333333333333,
+        "max": 5.34
       },
       "count": 15,
       "sourceCount": 15,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.544995,
@@ -2541,13 +2543,13 @@
       "metric": {
         "field": "__value",
         "unit": "°C",
-        "min": -0.1,
-        "max": 5.5
+        "min": 0.2,
+        "max": 5.4
       },
       "count": 28,
       "sourceCount": 28,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.524263,
@@ -2591,7 +2593,7 @@
         "unit": "m"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -2620,13 +2622,13 @@
       "metric": {
         "field": "__value",
         "unit": "m",
-        "min": -0.49,
-        "max": 0.81
+        "min": -0.5,
+        "max": 0.83
       },
       "count": 4,
       "sourceCount": 4,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.975227,
@@ -2671,8 +2673,8 @@
       },
       "count": 1,
       "sourceCount": 1,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.975227,
@@ -2717,8 +2719,8 @@
       },
       "count": 1,
       "sourceCount": 1,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           13.024471,
@@ -2762,7 +2764,7 @@
         "unit": "mc/s"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -2790,12 +2792,14 @@
       "color": "#76acb1",
       "metric": {
         "field": "__value",
-        "unit": "mm"
+        "unit": "mm",
+        "min": 0.0,
+        "max": 0.200000000000017
       },
-      "count": 228,
-      "sourceCount": 228,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "count": 222,
+      "sourceCount": 222,
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.370662,
@@ -2842,8 +2846,8 @@
       },
       "count": 3,
       "sourceCount": 3,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           13.021855,
@@ -2887,7 +2891,7 @@
         "unit": "m"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -2917,12 +2921,12 @@
         "field": "__value",
         "unit": "m/s",
         "min": 0.1,
-        "max": 7.8
+        "max": 9.45
       },
-      "count": 101,
-      "sourceCount": 101,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "count": 100,
+      "sourceCount": 100,
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.370662,
@@ -2966,7 +2970,7 @@
         "unit": "°N"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -2997,7 +3001,7 @@
         "unit": "m/s"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -3026,13 +3030,13 @@
       "metric": {
         "field": "__value",
         "unit": "°N",
-        "min": 10.0,
-        "max": 316.733333333333
+        "min": 9.2,
+        "max": 352.866666666667
       },
-      "count": 12,
-      "sourceCount": 12,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "count": 13,
+      "sourceCount": 13,
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.544995,
@@ -3074,13 +3078,13 @@
       "metric": {
         "field": "__value",
         "unit": "m/s",
-        "min": 0.2,
-        "max": 2.26
+        "min": 0.125,
+        "max": 3.66666666666667
       },
-      "count": 12,
-      "sourceCount": 12,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "count": 13,
+      "sourceCount": 13,
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.544995,
@@ -3124,7 +3128,7 @@
         "unit": "Volt"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -3155,7 +3159,7 @@
         "unit": "°C"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -3187,8 +3191,8 @@
       },
       "count": 1,
       "sourceCount": 1,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           13.024471,
@@ -3233,8 +3237,8 @@
       },
       "count": 1,
       "sourceCount": 1,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           13.024471,
@@ -3279,8 +3283,8 @@
       },
       "count": 1,
       "sourceCount": 1,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           13.024471,
@@ -3325,8 +3329,8 @@
       },
       "count": 1,
       "sourceCount": 1,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           13.024471,
@@ -3369,12 +3373,12 @@
         "field": "__value",
         "unit": "mA",
         "min": 0.0,
-        "max": 1224.0
+        "max": 1968.0
       },
-      "count": 244,
-      "sourceCount": 244,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "count": 231,
+      "sourceCount": 231,
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.370662,
@@ -3416,13 +3420,13 @@
       "metric": {
         "field": "__value",
         "unit": "mA",
-        "min": 16.0,
-        "max": 532.0
+        "min": 21.0,
+        "max": 477.0
       },
-      "count": 243,
-      "sourceCount": 243,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "count": 230,
+      "sourceCount": 230,
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.370662,
@@ -3464,13 +3468,13 @@
       "metric": {
         "field": "__value",
         "unit": "°C",
-        "min": -1.2,
-        "max": 3.3
+        "min": -1.6,
+        "max": 4.0
       },
       "count": 8,
       "sourceCount": 8,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.611949,
@@ -3511,12 +3515,14 @@
       "color": "#76acb1",
       "metric": {
         "field": "__value",
-        "unit": "mm"
+        "unit": "mm",
+        "min": 0.0,
+        "max": 0.2
       },
-      "count": 228,
-      "sourceCount": 228,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "count": 221,
+      "sourceCount": 221,
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.370662,
@@ -3561,10 +3567,10 @@
         "min": 0.0,
         "max": 0.2
       },
-      "count": 228,
-      "sourceCount": 228,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "count": 221,
+      "sourceCount": 221,
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.370662,
@@ -3609,10 +3615,10 @@
         "min": 0.0,
         "max": 0.2
       },
-      "count": 228,
-      "sourceCount": 228,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "count": 221,
+      "sourceCount": 221,
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.370662,
@@ -3655,12 +3661,12 @@
         "field": "__value",
         "unit": "mm",
         "min": 0.0,
-        "max": 13.4
+        "max": 19.0
       },
-      "count": 229,
-      "sourceCount": 229,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "count": 221,
+      "sourceCount": 221,
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.370662,
@@ -3704,7 +3710,7 @@
         "unit": "°C"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -3735,7 +3741,7 @@
         "unit": "°C"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -3764,13 +3770,13 @@
       "metric": {
         "field": "__value",
         "unit": "°C",
-        "min": -18.7,
-        "max": -0.4
+        "min": -15.0,
+        "max": 0.8
       },
       "count": 7,
       "sourceCount": 7,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.505972,
@@ -3815,8 +3821,8 @@
       },
       "count": 1,
       "sourceCount": 1,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           13.47033,
@@ -3861,8 +3867,8 @@
       },
       "count": 1,
       "sourceCount": 1,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           13.57348,
@@ -3904,13 +3910,13 @@
       "metric": {
         "field": "__value",
         "unit": "m/s",
-        "min": 0.17,
-        "max": 1.76
+        "min": 0.0,
+        "max": 1.78
       },
       "count": 13,
       "sourceCount": 13,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.514495,
@@ -3952,13 +3958,13 @@
       "metric": {
         "field": "__value",
         "unit": "°C",
-        "min": -8.8,
-        "max": -1.5
+        "min": -6.0,
+        "max": -1.3
       },
       "count": 7,
       "sourceCount": 7,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.505972,
@@ -4000,13 +4006,13 @@
       "metric": {
         "field": "__value",
         "unit": "°C",
-        "min": -7.5,
-        "max": 3.8
+        "min": -6.3,
+        "max": 5.7
       },
       "count": 7,
       "sourceCount": 7,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.505972,
@@ -4048,13 +4054,13 @@
       "metric": {
         "field": "__value",
         "unit": "°C",
-        "min": -7.6,
-        "max": 4.6
+        "min": -1.1,
+        "max": 7.6
       },
       "count": 7,
       "sourceCount": 7,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.505972,
@@ -4096,13 +4102,13 @@
       "metric": {
         "field": "__value",
         "unit": "°C",
-        "min": -5.7,
-        "max": 3.1
+        "min": -1.7,
+        "max": 6.8
       },
       "count": 7,
       "sourceCount": 7,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.505972,
@@ -4146,7 +4152,7 @@
         "unit": "°C"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -4177,7 +4183,7 @@
         "unit": "°C"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -4208,7 +4214,7 @@
         "unit": "°C"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -4239,7 +4245,7 @@
         "unit": "°C"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -4270,7 +4276,7 @@
         "unit": "°C"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -4301,7 +4307,7 @@
         "unit": "°C"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -4332,7 +4338,7 @@
         "unit": "°C"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -4363,7 +4369,7 @@
         "unit": "s"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -4394,7 +4400,7 @@
         "unit": "°N"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -4424,10 +4430,10 @@
         "field": "__value",
         "unit": "sts"
       },
-      "count": 38,
-      "sourceCount": 38,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "count": 39,
+      "sourceCount": 39,
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.524263,
@@ -4469,13 +4475,13 @@
       "metric": {
         "field": "__value",
         "unit": "",
-        "min": 54.5,
-        "max": 71.4
+        "min": 24.1,
+        "max": 71.6
       },
       "count": 11,
       "sourceCount": 11,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.514495,
@@ -4518,12 +4524,12 @@
         "field": "__value",
         "unit": "%",
         "min": 0.5,
-        "max": 105.0
+        "max": 125.8
       },
       "count": 11,
       "sourceCount": 11,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.514495,
@@ -4566,12 +4572,12 @@
         "field": "__value",
         "unit": "°N",
         "min": 1.0,
-        "max": 354.0
+        "max": 357.0
       },
-      "count": 102,
-      "sourceCount": 102,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "count": 101,
+      "sourceCount": 101,
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.370662,
@@ -4614,12 +4620,12 @@
         "field": "__value",
         "unit": "cm",
         "min": -2.0,
-        "max": 51.0
+        "max": 52.0
       },
-      "count": 66,
-      "sourceCount": 66,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "count": 62,
+      "sourceCount": 62,
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.370662,
@@ -4662,12 +4668,12 @@
         "field": "__value",
         "unit": "W/m2",
         "min": 0.0,
-        "max": 15.9
+        "max": 24.8
       },
       "count": 2,
       "sourceCount": 2,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.572656,
@@ -4711,7 +4717,7 @@
         "unit": "Ah"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -4742,7 +4748,7 @@
         "unit": "hits/s"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -4770,12 +4776,14 @@
       "color": "#76acb1",
       "metric": {
         "field": "__value",
-        "unit": "mm"
+        "unit": "mm",
+        "min": 0.0,
+        "max": 0.2
       },
-      "count": 224,
-      "sourceCount": 224,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "count": 199,
+      "sourceCount": 199,
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.370662,
@@ -4819,7 +4827,7 @@
         "unit": "hits/s"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -4850,7 +4858,7 @@
         "unit": "hits/s"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -4881,7 +4889,7 @@
         "unit": "hits/s"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -4912,7 +4920,7 @@
         "unit": "#"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -4943,7 +4951,7 @@
         "unit": "#"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -4974,7 +4982,7 @@
         "unit": "%"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -5005,7 +5013,7 @@
         "unit": "%"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -5036,7 +5044,7 @@
         "unit": "%"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -5067,7 +5075,7 @@
         "unit": "%"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -5098,7 +5106,7 @@
         "unit": "%"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -5129,7 +5137,7 @@
         "unit": "%"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -5160,7 +5168,7 @@
         "unit": "%"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -5191,7 +5199,7 @@
         "unit": "%"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -5222,7 +5230,7 @@
         "unit": "%"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -5253,7 +5261,7 @@
         "unit": "%"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -5284,7 +5292,7 @@
         "unit": "%"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -5315,7 +5323,7 @@
         "unit": "%"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -5346,7 +5354,7 @@
         "unit": "%"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -5377,7 +5385,7 @@
         "unit": "%"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -5408,7 +5416,7 @@
         "unit": "%"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -5438,29 +5446,14 @@
         "field": "__value",
         "unit": "mc/s"
       },
-      "count": 1,
-      "sourceCount": 1,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
-      "bounds": [
-        [
-          13.496333,
-          45.761667
-        ],
-        [
-          13.496333,
-          45.761667
-        ]
-      ],
+      "count": 0,
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
-      "fields": [
-        "stationId",
-        "sensorId"
-      ],
-      "warnings": [],
-      "file": "pcr-extra-108.geojson"
+      "warnings": [
+        "Nessuna osservazione nella risposta latest al momento dell’acquisizione. Il canale viene verificato automaticamente."
+      ]
     },
     {
       "id": "pcr-extra-109",
@@ -5484,29 +5477,14 @@
         "field": "__value",
         "unit": "mc/s"
       },
-      "count": 1,
-      "sourceCount": 1,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
-      "bounds": [
-        [
-          13.496333,
-          45.761667
-        ],
-        [
-          13.496333,
-          45.761667
-        ]
-      ],
+      "count": 0,
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
-      "fields": [
-        "stationId",
-        "sensorId"
-      ],
-      "warnings": [],
-      "file": "pcr-extra-109.geojson"
+      "warnings": [
+        "Nessuna osservazione nella risposta latest al momento dell’acquisizione. Il canale viene verificato automaticamente."
+      ]
     },
     {
       "id": "pcr-extra-113",
@@ -5531,7 +5509,7 @@
         "unit": "mm"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -5562,7 +5540,7 @@
         "unit": "mm"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -5593,7 +5571,7 @@
         "unit": ""
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -5624,7 +5602,7 @@
         "unit": ""
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -5655,7 +5633,7 @@
         "unit": "dB"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -5686,7 +5664,7 @@
         "unit": "mm"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -5717,7 +5695,7 @@
         "unit": "V"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -5748,7 +5726,7 @@
         "unit": "dB"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -5779,7 +5757,7 @@
         "unit": "dB"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -5810,7 +5788,7 @@
         "unit": "%"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -5841,7 +5819,7 @@
         "unit": "%"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -5872,7 +5850,7 @@
         "unit": "%"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -5903,7 +5881,7 @@
         "unit": ""
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -5934,7 +5912,7 @@
         "unit": "°C"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -5965,7 +5943,7 @@
         "unit": "°C"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -5996,7 +5974,7 @@
         "unit": "°C"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -6027,7 +6005,7 @@
         "unit": "cm"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -6059,8 +6037,8 @@
       },
       "count": 1,
       "sourceCount": 1,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           13.274721,
@@ -6104,7 +6082,7 @@
         "unit": "°C"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -6135,7 +6113,7 @@
         "unit": "°C"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -6166,7 +6144,7 @@
         "unit": "°C"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -6197,7 +6175,7 @@
         "unit": "°C"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -6228,7 +6206,7 @@
         "unit": "°C"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -6259,7 +6237,7 @@
         "unit": "°C"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -6290,7 +6268,7 @@
         "unit": "°C"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -6322,8 +6300,8 @@
       },
       "count": 1,
       "sourceCount": 1,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.975227,
@@ -6367,7 +6345,7 @@
         "unit": "m"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -6396,13 +6374,13 @@
       "metric": {
         "field": "__value",
         "unit": "°N",
-        "min": 82.0,
-        "max": 162.0
+        "min": 96.0666666666667,
+        "max": 135.333333333333
       },
       "count": 3,
       "sourceCount": 3,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           13.48185,
@@ -6444,13 +6422,13 @@
       "metric": {
         "field": "__value",
         "unit": "m/s",
-        "min": 0.953333333333333,
-        "max": 1.75333333333333
+        "min": 1.67333333333333,
+        "max": 6.32
       },
       "count": 3,
       "sourceCount": 3,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           13.48185,
@@ -6494,7 +6472,7 @@
         "unit": "%ON"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -6524,12 +6502,12 @@
         "field": "__value",
         "unit": "°C",
         "min": 1.1,
-        "max": 6.2
+        "max": 6.5
       },
       "count": 8,
       "sourceCount": 8,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.611949,
@@ -6571,13 +6549,13 @@
       "metric": {
         "field": "__value",
         "unit": "°C",
-        "min": 2.4,
-        "max": 7.9
+        "min": 2.3,
+        "max": 8.0
       },
       "count": 8,
       "sourceCount": 8,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.611949,
@@ -6619,13 +6597,13 @@
       "metric": {
         "field": "__value",
         "unit": "°C",
-        "min": 3.2,
-        "max": 8.9
+        "min": 3.0,
+        "max": 8.8
       },
       "count": 8,
       "sourceCount": 8,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.611949,
@@ -6667,13 +6645,13 @@
       "metric": {
         "field": "__value",
         "unit": "°C",
-        "min": 3.7,
-        "max": 9.7
+        "min": 3.4,
+        "max": 9.5
       },
       "count": 8,
       "sourceCount": 8,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.611949,
@@ -6720,8 +6698,8 @@
       },
       "count": 8,
       "sourceCount": 8,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.611949,
@@ -6764,12 +6742,12 @@
         "field": "__value",
         "unit": "%VOL",
         "min": 9.0,
-        "max": 41.0
+        "max": 40.3333333333333
       },
       "count": 8,
       "sourceCount": 8,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.611949,
@@ -6816,8 +6794,8 @@
       },
       "count": 8,
       "sourceCount": 8,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.611949,
@@ -6862,10 +6840,10 @@
         "min": 0.0,
         "max": 3072.0
       },
-      "count": 150,
-      "sourceCount": 150,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "count": 139,
+      "sourceCount": 139,
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.370662,
@@ -6910,8 +6888,8 @@
       },
       "count": 1,
       "sourceCount": 1,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           13.336865901947,
@@ -6958,8 +6936,8 @@
       },
       "count": 8,
       "sourceCount": 8,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
-      "generatedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
+      "generatedAt": "2026-12-04T08:06:55.731369+00:00",
       "bounds": [
         [
           12.714826,
@@ -7003,7 +6981,7 @@
         "unit": "°C"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -7034,7 +7012,7 @@
         "unit": "°C"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
@@ -7065,7 +7043,7 @@
         "unit": "W/m2"
       },
       "count": 0,
-      "retrievedAt": "2026-12-03T07:26:17.376621+00:00",
+      "retrievedAt": "2026-12-04T08:06:55.731369+00:00",
       "geometryTypes": [
         "Point"
       ],
