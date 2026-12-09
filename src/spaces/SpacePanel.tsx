@@ -38,7 +38,7 @@ export function SpacePanel() {
     });
     return () => cancelAnimationFrame(frame);
   }, [active, selected, areaId, tab, inspectionRequest]);
-  if (!active) return <RegionalPanel />;
+  if (!active) return tab === "areas" ? <AreasPanel /> : <RegionalPanel />;
   if (active === "air") return <AirPanel/>;
   return (
     <div ref={content}>

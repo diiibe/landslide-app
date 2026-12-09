@@ -55,6 +55,8 @@ it("keeps catalog failures visible above the mobile category/results switch and 
 it("keeps desktop refinements opt-in and returns focus to their disclosure",()=>{
  vi.stubGlobal("matchMedia",vi.fn(()=>({matches:false,addEventListener:vi.fn(),removeEventListener:vi.fn()})));
  render(<CatalogBrowser/>);
+ expect(screen.getByRole("heading",{name:"Catalogo dei dati"})).toHaveFocus();
+ expect(screen.getByRole("searchbox",{name:"Cerca nel catalogo"})).not.toHaveFocus();
  const toggle=screen.getByRole("button",{name:"Filtri"});
  const fields=document.getElementById(toggle.getAttribute("aria-controls")!)!;
  expect(fields).not.toBeVisible();
