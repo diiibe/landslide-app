@@ -113,14 +113,15 @@ describe("Unified catalog experience", () => {
     fireEvent.click(screen.getByRole("checkbox", { name: "Classe 4" }));
     expect(useAppStore.getState().susceptibilityStyle.bodies.classes).toEqual([2, 5]);
   });
-  it("focuses the catalog search after opening and returns focus to the input after clearing", () => {
+  it("opens the catalog without focusing search and returns focus to the input after an explicit clear", () => {
     render(<App />);
     fireEvent.click(screen.getByRole("button", { name: "Catalogo" }));
     const dialog = screen.getByRole("dialog", { name: "Catalogo dei dati" });
     const search = within(dialog).getByRole("searchbox", {
       name: "Cerca nel catalogo",
     });
-    expect(search).toHaveFocus();
+    expect(within(dialog).getByRole("heading", { name: "Catalogo dei dati" })).toHaveFocus();
+    expect(search).not.toHaveFocus();
     fireEvent.change(search, { target: { value: "zone diffuse" } });
     const clear = within(dialog).getByRole("button", {
       name: "Svuota · Cerca nel catalogo",

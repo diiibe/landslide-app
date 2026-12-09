@@ -111,22 +111,22 @@ export function LayersButton() {
       className={styles.stackTrigger}
       hidden={drawing}
       aria-label={
-        active && open && tab !== "layers"
-          ? "Mostra i livelli dello spazio"
+        open && (tab === "areas" || active && tab !== "layers")
+          ? active ? "Mostra i livelli dello spazio" : "Mostra i livelli"
           : open
             ? "Chiudi sulla mappa"
             : "Apri sulla mappa"
       }
       aria-controls="drawer-panel"
-      aria-expanded={open && (!active || tab === "layers")}
+      aria-expanded={open && tab !== "areas" && (!active || tab === "layers")}
       onClick={() => {
         const space = useExperienceStore.getState();
         if(space.activeId==="air"){useAirStore.setState({inspector:null});if(window.matchMedia?.("(max-width:1000px)").matches)closeAirControls(false);}
-        if (space.activeId && open && space.tab !== "layers") {
+        if (open && (space.tab === "areas" || space.activeId && space.tab !== "layers")) {
           useExperienceStore.setState({ tab: "layers" });
           return;
         }
-        if (space.activeId) useExperienceStore.setState({ tab: "layers" });
+        useExperienceStore.setState({ tab: "layers" });
         toggle();
         if (!open)
           document.getElementById("drawer-panel")?.scrollTo?.({ top: 0 });

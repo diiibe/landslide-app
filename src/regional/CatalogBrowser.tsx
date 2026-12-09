@@ -66,9 +66,7 @@ export function CatalogBrowser() {
     const el = dialog.current;
     if (open && el && !el.open) {
       el.showModal();
-      if (window.matchMedia?.(mobileCatalogQuery).matches)
-        el.querySelector<HTMLElement>("#catalog-title")?.focus();
-      else el.querySelector<HTMLInputElement>('input[type="search"]')?.focus();
+      el.querySelector<HTMLElement>("#catalog-title")?.focus({ preventScroll: true });
     } else if (!open && el?.open) el.close();
   }, [open]);
   return (
